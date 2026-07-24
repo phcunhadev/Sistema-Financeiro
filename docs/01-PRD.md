@@ -69,3 +69,22 @@ Os principais problemas identificados são:
 - Falta de relatórios simples que auxiliem no planejamento financeiro.
 
 O Sistema Financeiro tem como objetivo centralizar essas informações em um único ambiente, oferecendo uma visão clara, rápida e organizada da vida financeira do usuário.
+
+## 5. Solução Proposta
+
+O Sistema Financeiro oferecerá uma plataforma web moderna, intuitiva e responsiva, permitindo que o usuário acompanhe toda sua vida financeira em um único lugar.
+
+A solução será baseada em uma experiência simples e objetiva, permitindo registrar movimentações rapidamente e visualizar informações importantes sem a necessidade de acessar diversos aplicativos bancários.
+
+Os principais recursos oferecidos serão:
+
+- Dashboard com resumo financeiro em tempo real.
+- Cadastro de receitas e despesas.
+- Controle de patrimônio.
+- Definição e acompanhamento de metas financeiras.
+- Histórico completo de movimentações.
+- Relatórios e gráficos para análise financeira.
+- Fechamento automático do mês com estatísticas.
+- Perfil do usuário e configurações personalizadas.
+
+Toda a plataforma será desenvolvida com foco em facilidade de uso, desempenho, segurança e possibilidade de expansão para novas funcionalidades no futuro.
