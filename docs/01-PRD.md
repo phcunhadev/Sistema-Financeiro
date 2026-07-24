@@ -25,3 +25,32 @@ Desenvolver um sistema financeiro web moderno para gerenciamento completo das fi
 - Garantir segurança e proteção dos dados dos usuários.
 - Construir um código organizado, documentado e escalável.
 - Utilizar boas práticas de engenharia de software durante todo o desenvolvimento.
+
+## 3. Público-Alvo
+
+O Sistema Financeiro foi projetado inicialmente para pessoas que desejam organizar suas finanças pessoais de forma simples, prática e visual.
+
+### Persona Principal
+
+- Pessoas entre 18 e 45 anos.
+- Usuários que desejam controlar receitas, despesas e patrimônio.
+- Pessoas que buscam criar o hábito de acompanhar sua vida financeira.
+- Usuários que preferem uma interface moderna e intuitiva.
+
+### Personas Secundárias
+
+- Trabalhadores com salário fixo.
+- Profissionais autônomos.
+- Freelancers.
+- Pequenos empreendedores.
+- Estudantes.
+- Pessoas que possuem múltiplas fontes de renda.
+
+### Necessidades
+
+- Saber quanto dinheiro possuem disponível.
+- Controlar gastos diários.
+- Acompanhar metas financeiras.
+- Visualizar gráficos e estatísticas.
+- Organizar o patrimônio.
+- Planejar o futuro financeiro.
