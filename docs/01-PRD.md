@@ -54,3 +54,18 @@ O Sistema Financeiro foi projetado inicialmente para pessoas que desejam organiz
 - Visualizar gráficos e estatísticas.
 - Organizar o patrimônio.
 - Planejar o futuro financeiro.
+
+## 4. Problema que o Produto Resolve
+
+Atualmente, muitas pessoas possuem dificuldade para acompanhar sua situação financeira de maneira simples e centralizada. As informações ficam distribuídas entre aplicativos bancários, cartões de crédito e anotações, dificultando a tomada de decisões.
+
+Os principais problemas identificados são:
+
+- Falta de controle sobre receitas e despesas.
+- Dificuldade para visualizar o saldo disponível rapidamente.
+- Pouco acompanhamento das metas financeiras.
+- Ausência de uma visão consolidada do patrimônio.
+- Necessidade de acessar diversos aplicativos para consultar informações financeiras.
+- Falta de relatórios simples que auxiliem no planejamento financeiro.
+
+O Sistema Financeiro tem como objetivo centralizar essas informações em um único ambiente, oferecendo uma visão clara, rápida e organizada da vida financeira do usuário.
